@@ -40,10 +40,14 @@ Records are kept on our own server (scan.turcoder26.com), which runs on Cloudfla
 
 Deletion: with "Delete sent data" under Settings > "Allow sending data to help support" you can delete all records sent from this phone at any time. Switching the permission off stops new sending and removes waiting records; use "Delete sent data" for those already sent. The secret key needed for this is only on your phone (and possibly in the phone's own backup). If you uninstall the app we cannot tell which records are yours; they are deleted after 12 months at the latest. Deleted records can remain in restore copies of the database for up to 30 days.
 
+**Sesli giriş (yalnızca Android).** Sesli komutlar ve sesle yazdırılan geri bildirim, cihazının kendi konuşma tanıma hizmetini açar (çoğu cihazda Google'ınki). Sesini bu hizmet kendi gizlilik politikasına göre kaydeder ve yazıya çevirir. Uygulamanın mikrofon izni yoktur, yalnızca tanınan yazıyı alır ve sesli komutu yalnızca cihazında kullanır.
+
+**Voice input (Android only).** Voice commands and dictated feedback open the speech recognition of your device (on most devices Google's). That service records and recognises your voice under its own privacy policy. The app has no microphone permission, receives only the recognised text and uses a voice command only on your device.
+
 **Reklamlar (yalnızca Android).** Ücretsiz sürümde Google AdMob reklamları gösterilir. AdMob, reklamları göstermek ve ölçmek için reklam kimliği gibi cihaz tanımlayıcılarını, IP adresini ve uygulama etkileşimlerini Google'ın gizlilik politikasına göre kullanabilir (https://policies.google.com/privacy). Gerektiğinde kişiselleştirilmiş reklamlardan önce Google'ın onay formuyla izin istenir. Pro kullanıcıları reklam görmez.
 
 **Advertising (Android only).** The free version shows ads served by Google AdMob. AdMob may collect and use device identifiers (such as the Android advertising ID), IP address and app interaction data to show and measure ads, as described in Google's privacy policy (https://policies.google.com/privacy). Where required, the app asks for consent through Google's consent form before personalized ads are shown. Pro users do not see ads.
 
 İletişim: serkantosun3534@gmail.com
 
-Son güncelleme: 24 Aralık 2026
+Son güncelleme: 31 Aralık 2026
