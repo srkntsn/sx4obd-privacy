@@ -1,5 +1,7 @@
 # Suzuki SX4 OBD - Gizlilik Politikası
 
+Other languages: [English](en/) · [Deutsch](de/) · [Français](fr/) · [Español](es/) · [Italiano](it/) · [Português](pt/) · [Polski](pl/) · [Ελληνικά](el/) · [Русский](ru/) · [Українська](uk/) · [العربية](ar/) · [日本語](ja/) · [中文](zh/)
+
 Uygulama hesap istemez; adınızı, konumunuzu veya şasi numaranızı geliştiriciye göndermez.
 
 Araç verileri yalnızca cihazınızda işlenir ve üçüncü taraflarla paylaşılmaz. İstisnalar, aşağıda anlatılan ve izninize bağlı iki özelliktir: yapay zekâ açıklaması ve destek için veri gönderimi.
