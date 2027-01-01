@@ -42,9 +42,13 @@ Records are kept on our own server (scan.turcoder26.com), which runs on Cloudfla
 
 Deletion: with "Delete sent data" under Settings > "Allow sending data to help support" you can delete all records sent from this phone at any time. Switching the permission off stops new sending and removes waiting records; use "Delete sent data" for those already sent. The secret key needed for this is only on your phone (and possibly in the phone's own backup). If you uninstall the app we cannot tell which records are yours; they are deleted after 12 months at the latest. Deleted records can remain in restore copies of the database for up to 30 days.
 
-**Sesli giriş (yalnızca Android).** Sesli komutlar ve sesle yazdırılan geri bildirim, cihazının kendi konuşma tanıma hizmetini açar (çoğu cihazda Google'ınki). Sesini bu hizmet kendi gizlilik politikasına göre kaydeder ve yazıya çevirir. Uygulamanın mikrofon izni yoktur, yalnızca tanınan yazıyı alır ve sesli komutu yalnızca cihazında kullanır.
+**Sesli giriş (yalnızca Android).** Sesli komutlar ve sesle yazdırılan geri bildirim, cihazının kendi konuşma tanıma hizmetini açar (çoğu cihazda Google'ınki). Sesini bu hizmet kendi gizlilik politikasına göre kaydeder ve yazıya çevirir. Sesli giriş için uygulamanın mikrofon iznine ihtiyacı yoktur; uygulama yalnızca tanınan yazıyı alır ve sesli komutu yalnızca cihazında kullanır.
 
-**Voice input (Android only).** Voice commands and dictated feedback open the speech recognition of your device (on most devices Google's). That service records and recognises your voice under its own privacy policy. The app has no microphone permission, receives only the recognised text and uses a voice command only on your device.
+**Voice input (Android only).** Voice commands and dictated feedback open the speech recognition of your device (on most devices Google's). That service records and recognises your voice under its own privacy policy. Voice input does not need the microphone permission; the app receives only the recognised text and uses a voice command only on your device.
+
+**Müzikle uyumlu halka efekti (yalnızca Android, Suzuki OBD 1.0.112 sürümünden itibaren).** Plus ekranındaki "Halka müziğe uysun" ayarı kapalı gelir; sen açarsan Android mikrofon izni ister ve uygulama bu izinle, yalnızca Plus ekranı açık ve öndeyken, cihazında çalan sesin seviyesini okuyup halkanın ışığını buna göre değiştirir; mikrofonu dinlemez, ses kaydetmez, saklamaz ve hiçbir yere göndermez. İzin vermezsen uygulamanın geri kalanı aynı şekilde çalışır. Ayarı istediğin zaman kapatabilir, izni cihazının ayarlarından geri alabilirsin.
+
+**Music ring effect (Android only, from Suzuki OBD 1.0.112).** The setting "Ring follows the music" on the Plus screen is off by default; if you turn it on, Android asks for the microphone permission, and with it the app reads the volume level of the sound playing on your device, only while the Plus screen is open and in front, and changes the light of the ring to match; it does not listen to the microphone and does not record, store or send any audio. Without the permission the rest of the app works the same. You can turn the setting off at any time and withdraw the permission in your device's settings.
 
 **Reklamlar (yalnızca Android).** Ücretsiz sürümde Google AdMob reklamları gösterilir. AdMob, reklamları göstermek ve ölçmek için reklam kimliği gibi cihaz tanımlayıcılarını, IP adresini ve uygulama etkileşimlerini Google'ın gizlilik politikasına göre kullanabilir (https://policies.google.com/privacy). Gerektiğinde kişiselleştirilmiş reklamlardan önce Google'ın onay formuyla izin istenir. Pro kullanıcıları reklam görmez.
 
@@ -52,4 +56,4 @@ Deletion: with "Delete sent data" under Settings > "Allow sending data to help s
 
 İletişim: serkantosun3534@gmail.com
 
-Son güncelleme: 31 Aralık 2026
+Son güncelleme: 1 Ocak 2027
